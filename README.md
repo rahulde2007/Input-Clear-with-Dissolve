@@ -46,10 +46,10 @@ Visit `http://localhost:4173`.
 
 1. Copy the component markup from `index.html` into the page or container where the input should appear.
 2. Add the styles from `style.css` to the existing website stylesheet.
-3. Include `index.js` after the component markup:
+3. Include `script.js` after the component markup:
 
 ```html
-<script src="./index.js"></script>
+<script src="./script.js"></script>
 ```
 
 4. Use a container-specific selector or wrap the component in a dedicated class to scope the existing `.card`, `.p13-*`, and `.btn-animate` selectors and avoid conflicts with other page styles.
