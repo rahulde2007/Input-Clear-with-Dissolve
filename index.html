@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Input clear with dissolve</title>
+    <link rel="stylesheet" href="./style.css">
+  </head>
+  <body>
+    <main class="card" data-proto-card data-cat="effects">
+      <div class="card-stage">
+        <div class="stage-inner p13-stage-inner">
+          <div class="p13-search has-value" data-proto-p13>
+            <span class="p13-search__icon" aria-hidden="true">
+              <svg viewBox="0 0 16 16" fill="none">
+                <path d="M14 14L11.1 11.1M12.6667 7.33333C12.6667 10.2789 10.2789 12.6667 7.33333 12.6667C4.38781 12.6667 2 10.2789 2 7.33333C2 4.38781 4.38781 2 7.33333 2C10.2789 2 12.6667 4.38781 12.6667 7.33333Z"
+                  stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </span>
+            <input class="p13-search__input"
+                   type="text"
+                   value="How do transitions work?"
+                   placeholder="Search"
+                   autocomplete="off"
+                   spellcheck="false"
+                   aria-label="Search">
+            <div class="p13-search__text-mirror" aria-hidden="true">How do transitions work?</div>
+            <div class="p13-search__fake-placeholder" aria-hidden="true">Search</div>
+            <div class="p13-search__clear-glow" aria-hidden="true"></div>
+            <button type="button" class="p13-search__clear" aria-label="Clear search">
+              <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path fill-rule="evenodd" clip-rule="evenodd"
+                  d="M10 20C15.5228 20 20 15.5228 20 10C20 4.47715 15.5228 0 10 0C4.47715 0 0 4.47715 0 10C0 15.5228 4.47715 20 10 20ZM13.3701 6.62994C13.7253 6.98512 13.7253 7.56072 13.3701 7.91591L11.2856 10.0004L13.3701 12.0848C13.7253 12.44 13.7253 13.0156 13.3701 13.3708C13.0149 13.726 12.4393 13.726 12.0841 13.3708L9.99962 11.2864L7.91515 13.3708C7.55997 13.726 6.98437 13.726 6.62919 13.3708C6.27401 13.0156 6.27401 12.44 6.62919 12.0848L8.71366 10.0004L6.62919 7.91591C6.27401 7.56072 6.27401 6.98512 6.62919 6.62994C6.98437 6.27476 7.55997 6.27476 7.91515 6.62994L9.99962 8.71441L12.0841 6.62994C12.4393 6.27476 13.0149 6.27476 13.3701 6.62994Z"
+                  fill="currentColor"/>
+              </svg>
+            </button>
+          </div>
+        </div>
+        <button type="button" class="btn-animate" data-proto="13">Reset text</button>
+      </div>
+    </main>
+    <script src="./index.js"></script>
+  </body>
+</html>
