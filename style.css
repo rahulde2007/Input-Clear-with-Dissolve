@@ -52,14 +52,15 @@ html[data-theme="dark"] {
 :where(.card), :where(.card) *, :where(.card) *::before, :where(.card) *::after { box-sizing: border-box; margin: 0; padding: 0; }
 body {
   min-height: 100vh;
+  margin: 0;
   display: grid;
   place-items: center;
   background: var(--stage-bg);
   color: var(--stage-fg);
   font-family: var(--font-sans);
 }
-.card { position: relative; width: 296px; height: 260px; color: var(--text); font-family: var(--font-sans); }
-.card > .card-stage { inset: 0; width: auto; height: auto; max-width: none; border-radius: 0; }
+.card { position: relative; width: min(296px, calc(100vw - 32px)); height: 260px; color: var(--text); font-family: var(--font-sans); }
+.card > .card-stage { inset: 0; width: auto; height: auto; max-width: none; border-radius: 16px; overflow: visible; background: #141414; }
 .card > .card-stage::after { content: none; }
 
 .card-stage {
@@ -86,7 +87,7 @@ body {
   z-index: 10;
 }
 html[data-theme="dark"] .card-stage {
-  background: var(--stage-bg);
+  background: #141414;
 }
 html[data-theme="dark"] .card-stage::after {
   box-shadow: inset 0 0 0 1px var(--stage-border);
